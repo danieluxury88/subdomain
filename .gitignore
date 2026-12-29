@@ -1,0 +1,3 @@
+# Personal files, never committed
+/Makefile.local
+*.code-workspace
